@@ -1,0 +1,13 @@
+[package]
+name = "rshell"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+colored = "3.0.0"
+coreutils = { path = "../coreutils" }
+ctrlc = "3.5.4"
+rustyline = "19.0.0"
+
+[lints]
+workspace = true
